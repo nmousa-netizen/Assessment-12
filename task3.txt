@@ -1,0 +1,18 @@
+Use AI to produce a summary of the Northwind Database "Orders" table, focusing on size, date range, key metrics, and trends. Compare the AI output to the human baseline using at least two criteria (accuracy, completeness, bias, reliability). Decide: accept / edit / reject, and explain why
+
+Baseline Summary Example:
+Dataset: Northwind Orders table
+Size: 830 rows × 14 columns
+Key Metrics:
+Total orders: 830
+Average freight cost: $78.92
+Most common ship country: USA
+Date range: 1996–1998
+
+
+Provide explanation below:
+
+The AI summary closely matches the human baseline in all numerical aspects and dataset scope. It is more complete as it offers trend insights, which, if verified, add value for most analytical contexts. No substantial bias or reliability issues are present.
+Minor edits may be needed to clarify that trends are inferred from typical Northwind usage datasets or actual data checked; otherwise, the summary is clear, accurate, and offers improved completeness.
+
+For submission, commit and push this file to your GitHub.
